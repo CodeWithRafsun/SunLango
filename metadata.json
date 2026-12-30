@@ -1,0 +1,6 @@
+{
+  "name": "SunLango",
+  "description": "Online and offline language translator by CodeSun with ML Kit on-device models, local Room history, favorites, speech, and expressive glassmorphism UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
